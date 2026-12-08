@@ -33,6 +33,7 @@
 - [mold remediation kennesaw homeowner hiring guide](https://local-business-guides.github.io/ars-mitigations-kennesaw/mold-remediation-kennesaw/): Searching mold remediation kennesaw? Learn what to ask, what to prepare, and when to get help for your Kennesaw home.
 
 ## Newsroom
+- [Kennesaw Owners Considering Mold Remediation Can Start With a New ARS Guide](https://local-business-guides.github.io/ars-mitigations-kennesaw/news/2026-12-08-kennesaw-owners-considering-mold-remediation-can/): ARS Mitigations has published a Kennesaw mold remediation guide, with a video on YouTube, a podcast episode and audio on SoundCloud. (2026-12-08)
 - [Kennesaw Readers Can Review ARS Mitigations' Remodeler Guide](https://local-business-guides.github.io/ars-mitigations-kennesaw/news/2026-11-12-kennesaw-readers-can-review-ars-mitigations/): ARS Mitigations released a Remodeler Kennesaw guide this week, with related video, podcast and audio materials. (2026-11-12)
 - [Kennesaw Residents Can Explore ARS Mitigations' Fire Restoration Guide](https://local-business-guides.github.io/ars-mitigations-kennesaw/news/2026-11-12-kennesaw-residents-can-explore-ars-mitigations/): ARS Mitigations published a guide about fire damage restoration in Kennesaw, with related content on YouTube, in a podcast and on SoundCloud. (2026-11-12)
 - [ARS Mitigations Shares Kennesaw Carpet Cleaning Guide in Multiple Formats](https://local-business-guides.github.io/ars-mitigations-kennesaw/news/2026-11-03-ars-mitigations-shares-kennesaw-carpet-cleaning/): ARS Mitigations has released a guide to carpet cleaning service in Kennesaw, with a YouTube video, podcast episode and SoundCloud audio version. (2026-11-03)
@@ -50,4 +51,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/ars-mitigations-kennesaw/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/ars-mitigations-kennesaw/news/rss.xml)
-- [Main resource site](https://ars-kennesaw-mold.localwebsites.chatgpt.site/news/2026-11-18-ars-mitigations-publishes-mold-guide-alongside-new-video-and)
+- [Main resource site](https://ars-kennesaw-mold.localwebsites.chatgpt.site/news/2026-12-07-kennesaw-residents-get-a-new-flood-restoration-guide-video)
