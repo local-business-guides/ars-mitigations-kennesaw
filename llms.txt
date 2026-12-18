@@ -51,4 +51,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/ars-mitigations-kennesaw/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/ars-mitigations-kennesaw/news/rss.xml)
-- [Main resource site](https://ars-kennesaw-mold.localwebsites.chatgpt.site/news/2026-12-07-kennesaw-residents-get-a-new-flood-restoration-guide-video)
+- [Main resource site](https://ars-kennesaw-mold.localwebsites.chatgpt.site/news/2026-12-09-kennesaw-families-and-businesses-can-review-new-mold)
